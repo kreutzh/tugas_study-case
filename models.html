@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lineup Model Porsche - Porsche Studio</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Jelajahi seluruh lineup mobil sport Porsche, dari tipe legendaris 911 dan 718 hingga era elektrik Taycan dan fungsionalitas SUV Cayenne.">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+    <header id="main-header" class="scrolled">
+        <div class="container navbar">
+            <div class="logo-container">
+                <a href="index.html" class="logo">PORSCHE</a>
+                <span class="logo-badge">STUDIO</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="models.html" class="active">Models</a></li>
+                    <li><a href="configurator.html">Configurator</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <!-- Mobile Hamburger Toggle -->
+                <div class="hamburger" id="hamburger-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="nav-active-menu" id="mobile-menu-drawer">
+        <ul>
+            <li><a href="index.html" onclick="toggleMenu()">Home</a></li>
+            <li><a href="models.html" class="active" onclick="toggleMenu()">Models</a></li>
+            <li><a href="configurator.html" onclick="toggleMenu()">Configurator</a></li>
+            <li><a href="experience.html" onclick="toggleMenu()">Experience</a></li>
+            <li><a href="contact.html" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- ==========================================
+       MODELS HERO BANNER & FILTER BAR
+       ========================================== -->
+    <section class="models-hero">
+        <div class="container">
+            <h1 class="section-title">Model-Model Porsche</h1>
+            <p class="section-subtitle" style="margin-bottom: 20px;">Mewujudkan impian berkendara dalam berbagai performa dan keanggunan struktur mekanika otomotif.</p>
+            
+            <!-- Filter Bar Category Tabs -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="sports">Sports Cars</button>
+                <button class="filter-btn" data-filter="eperformance">E-Performance</button>
+                <button class="filter-btn" data-filter="suv">SUVs</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       MODELS LIST SHOWROOM GRID
+       ========================================== -->
+    <section class="models-list-section">
+        <div class="container">
+            <div class="models-display-grid" id="showroom-grid">
+                
+                <!-- Card 1: 911 GT3 RS -->
+                <div class="model-card show-item" data-category="sports">
+                    <div class="model-img-wrapper">
+                        <img src="assets/image/porsche_hero.png" alt="Porsche 911 GT3 RS">
+                        <span class="model-badge">911 Lineup</span>
+                    </div>
+                    <div class="model-details">
+                        <div>
+                            <h3 class="model-name">911 GT3 RS</h3>
+                            <p class="model-tagline">Aerodinamika balap ekstrim berlisensi jalan raya.</p>
+                        </div>
+                        
+                        <div class="model-specs">
+                            <div class="spec-item">
+                                <span class="spec-value">525 PS</span>
+                                <span class="spec-label">Tenaga</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-value">3.2 s</span>
+                                <span class="spec-label">0-100 km/h</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-value">296 km/h</span>
+                                <span class="spec-label">Top Speed</span>
+                            </div>
+                        </div>
+                        
+                        <div class="model-price-cta">
+                            <div class="model-price">
+                                Mulai dari
+                                <strong>Rp 9.50 Miliar</strong>
+                            </div>
+                            <a href="configurator.html?model=911" class="btn-porsche btn-small btn-porsche-primary">Configure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Taycan Turbo S -->
+                <div class="model-card show-item" data-category="eperformance">
+                    <div class="model-img-wrapper">
+                        <img src="assets/image/porsche_taycan.png" alt="Porsche Taycan Turbo S">
+                        <span class="model-badge" style="border-color: var(--accent-blue); color: var(--accent-blue);">Taycan Lineup</span>
+                    </div>
+                    <div class="model-details">
+                        <div>
+                            <h3 class="model-name">Taycan Turbo S</h3>
+                            <p class="model-tagline">Respons akselerasi instan bertenaga 100% elektrik.</p>
+                        </div>
+                        
+                        <div class="model-specs">
+                            <div class="spec-item">
+                                <span class="spec-value">761 PS</span>
+                                <span class="spec-label">Tenaga</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-value">2.8 s</span>
+                                <span class="spec-label">0-100 km/h</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-value">260 km/h</span>
+                                <span class="spec-label">Top Speed</span>
+                            </div>
+                        </div>
+                        
+                        <div class="model-price-cta">
+                            <div class="model-price">
+                                Mulai dari
+                                <strong>Rp 6.20 Miliar</strong>
+                            </div>
+                            <a href="configurator.html?model=taycan" class="btn-porsche btn-small btn-porsche-primary">Configure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: 718 Cayman GT4 -->
+                <div class="model-card show-item" data-category="sports">
+                    <div class="model-img-wrapper">
+                        <img src="assets/image/porsche_718.png" alt="Porsche 718 Cayman GT4">
+                        <span class="model-badge">718 Lineup</span>
+                    </div>
+                    <div class="model-details">
+                        <div>
+                            <h3 class="model-name">718 Cayman GT4</h3>
+                            <p class="model-tagline">Mesin tengah berkarakter tajam dengan stabilitas sempurna.</p>
+                        </div>
+                        
+                        <div class="model-specs">
+                            <div class="spec-item">
+                                <span class="spec-value">420 PS</span>
+                                <span class="spec-label">Tenaga</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-value">4.4 s</span>
+                                <span class="spec-label">0-100 km/h</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-value">304 km/h</span>
+                                <span class="spec-label">Top Speed</span>
+                            </div>
+                        </div>
+                        
+                        <div class="model-price-cta">
+                            <div class="model-price">
+                                Mulai dari
+                                <strong>Rp 3.80 Miliar</strong>
+                            </div>
+                            <a href="configurator.html?model=718" class="btn-porsche btn-small btn-porsche-primary">Configure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Cayenne Coupe Turbo GT -->
+                <div class="model-card show-item" data-category="suv">
+                    <div class="model-img-wrapper">
+                        <img src="assets/image/porsche_cayenne.png" alt="Porsche Cayenne Coupe Turbo GT">
+                        <span class="model-badge" style="border-color: #ffd700; color: #ffd700;">Cayenne Lineup</span>
+                    </div>
+                    <div class="model-details">
+                        <div>
+                            <h3 class="model-name">Cayenne Turbo GT</h3>
+                            <p class="model-tagline">Performa supercar dalam ketangguhan SUV mewah keluarga.</p>
+                        </div>
+                        
+                        <div class="model-specs">
+                            <div class="spec-item">
+                                <span class="spec-value">640 PS</span>
+                                <span class="spec-label">Tenaga</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-value">3.3 s</span>
+                                <span class="spec-label">0-100 km/h</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-value">300 km/h</span>
+                                <span class="spec-label">Top Speed</span>
+                            </div>
+                        </div>
+                        
+                        <div class="model-price-cta">
+                            <div class="model-price">
+                                Mulai dari
+                                <strong>Rp 5.40 Miliar</strong>
+                            </div>
+                            <a href="configurator.html?model=cayenne" class="btn-porsche btn-small btn-porsche-primary">Configure</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       FOOTER
+       ========================================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">PORSCHE</span>
+                    <p class="footer-desc">Memberikan pengalaman berkendara kelas dunia dengan standar kemewahan tertinggi dan teknologi otomotif mutakhir Jerman.</p>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#" class="social-circle"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Model Lines</h3>
+                    <ul class="footer-links">
+                        <li><a href="models.html?filter=911">Porsche 911</a></li>
+                        <li><a href="models.html?filter=taycan">Porsche Taycan</a></li>
+                        <li><a href="models.html?filter=718">Porsche 718</a></li>
+                        <li><a href="models.html?filter=cayenne">Porsche Cayenne</a></li>
+                        <li><a href="models.html?filter=panamera">Porsche Panamera</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Kustomisasi</h3>
+                    <ul class="footer-links">
+                        <li><a href="configurator.html?model=911">Konfigurasi 911</a></li>
+                        <li><a href="configurator.html?model=taycan">Konfigurasi Taycan</a></li>
+                        <li><a href="configurator.html?model=718">Konfigurasi 718</a></li>
+                        <li><a href="configurator.html">Katalog Aksesoris</a></li>
+                        <li><a href="models.html">Daftar Harga</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Layanan</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Hubungi Dealer</a></li>
+                        <li><a href="contact.html?subject=testdrive">Booking Test Drive</a></li>
+                        <li><a href="contact.html?subject=service">Servis Berkala</a></li>
+                        <li><a href="#">Garansi Porsche</a></li>
+                        <li><a href="#">Financing & Kredit</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Perusahaan</h3>
+                    <ul class="footer-links">
+                        <li><a href="experience.html">Porsche Heritage</a></li>
+                        <li><a href="experience.html?tab=motorsport">Motorsport</a></li>
+                        <li><a href="#">Karir & Karir Global</a></li>
+                        <li><a href="#">Press Release</a></li>
+                        <li><a href="#">Hubungan Investor</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2026 Porsche Studio Indonesia. Hak Cipta Dilindungi Undang-Undang.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat & Ketentuan</a>
+                    <a href="#">Kebijakan Cookie</a>
+                    <a href="#">Peta Situs</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+       JAVASCRIPT FOR FILTERING & MOBILE MENU
+       ========================================== -->
+    <script>
+        // 1. Script for Hamburger Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger-toggle');
+        const mobileDrawer = document.getElementById('mobile-menu-drawer');
+        
+        hamburger.addEventListener('click', toggleMenu);
+        
+        function toggleMenu() {
+            hamburger.classList.toggle('open');
+            mobileDrawer.classList.toggle('open');
+            
+            const spans = hamburger.querySelectorAll('span');
+            if(hamburger.classList.contains('open')) {
+                spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+                spans[1].style.opacity = '0';
+                spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+            } else {
+                spans[0].style.transform = 'none';
+                spans[1].style.opacity = '1';
+                spans[2].style.transform = 'none';
+            }
+        }
+
+        // 2. Interactive Showroom Filtering Script
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const modelCards = document.querySelectorAll('.model-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                modelCards.forEach(card => {
+                    card.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
+                    const category = card.getAttribute('data-category');
+
+                    if (filterValue === 'all' || category === filterValue) {
+                        // Show item with transition
+                        card.style.display = 'flex';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'scale(1)';
+                        }, 50);
+                    } else {
+                        // Hide item with transition
+                        card.style.opacity = '0';
+                        card.style.transform = 'scale(0.95)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // 3. Quick check url parameter for direct filter
+        window.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const filterParam = urlParams.get('filter');
+            if (filterParam) {
+                const targetBtn = document.querySelector(`.filter-btn[data-filter="${filterParam}"]`);
+                if (targetBtn) {
+                    targetBtn.click();
+                }
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porsche Experience - Warisan & Motorsport</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Jelajahi petualangan emosional bersama Porsche. Temukan dunia motorsport, sejarah museum legendaris, serta inovasi e-performance masa depan.">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+    <header id="main-header" class="scrolled">
+        <div class="container navbar">
+            <div class="logo-container">
+                <a href="index.html" class="logo">PORSCHE</a>
+                <span class="logo-badge">STUDIO</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="models.html">Models</a></li>
+                    <li><a href="configurator.html">Configurator</a></li>
+                    <li><a href="experience.html" class="active">Experience</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <!-- Mobile Hamburger Toggle -->
+                <div class="hamburger" id="hamburger-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="nav-active-menu" id="mobile-menu-drawer">
+        <ul>
+            <li><a href="index.html" onclick="toggleMenu()">Home</a></li>
+            <li><a href="models.html" onclick="toggleMenu()">Models</a></li>
+            <li><a href="configurator.html" onclick="toggleMenu()">Configurator</a></li>
+            <li><a href="experience.html" class="active" onclick="toggleMenu()">Experience</a></li>
+            <li><a href="contact.html" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- ==========================================
+       EXPERIENCE HERO SECTION
+       ========================================== -->
+    <section class="experience-hero">
+        <div class="hero-bg">
+            <img src="assets/image/porsche_718.png" alt="Porsche Racing Coastal Sunsets">
+        </div>
+        <div class="hero-overlay" style="background: linear-gradient(to top, rgba(10, 10, 10, 1) 0%, rgba(10, 10, 10, 0.4) 60%, rgba(10, 10, 10, 0.8) 100%);"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tag" style="color: #ffd700;"><i class="fas fa-trophy" style="margin-right: 8px;"></i>Gaya Hidup & Kejuaraan</span>
+                <h1 class="hero-title">Experience Porsche</h1>
+                <p class="hero-description" style="max-width: 700px; margin: 0 auto 30px auto;">Lebih dari sekadar produsen otomotif, Porsche adalah ekspresi dari gairah berkendara sejati, rekayasa tingkat tinggi di trek balap, dan loyalitas komunitas global.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       JOURNAL LIST (EDITORIAL DESIGN)
+       ========================================== -->
+    <section class="journal-section">
+        <div class="container">
+            
+            <!-- Featured Journal Post -->
+            <div class="journal-featured">
+                <div class="journal-featured-img">
+                    <img src="assets/image/porsche_718.png" alt="Porsche Motorsport track racing 718" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="journal-featured-content">
+                    <span class="journal-tag">Motorsport</span>
+                    <h2 class="journal-title">Crucible of Racing: Penakluk Sirkuit Sejati</h2>
+                    <p class="journal-excerpt">Setiap teknologi yang tersemat pada Porsche Anda hari ini lahir dari panasnya aspal sirkuit balap. Sejak kemenangan legendaris pertama kami, lintasan balap adalah lab pengujian ekstrem kami yang tiada henti.</p>
+                    <p class="journal-excerpt" style="margin-top: -15px;">Dari ketahanan Le Mans hingga reli pasir Paris-Dakar, rekayasa suspensi, manajemen suhu, dan efisiensi aerodinamika dibentuk demi satu tujuan: dominasi podium.</p>
+                    <a href="models.html?filter=sports" class="btn-porsche btn-porsche-red">Lihat Seri GT Sport</a>
+                </div>
+            </div>
+
+            <!-- Journal Grid (3 Columns) -->
+            <h2 class="section-title" style="margin-bottom: 50px;">Jurnal Eksklusif</h2>
+            <div class="journal-grid">
+                
+                <!-- Article 1 -->
+                <div class="journal-card">
+                    <div class="journal-card-img">
+                        <img src="assets/image/porsche_hero.png" alt="Porsche Museum Stuttgart" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div>
+                        <span class="journal-tag" style="color: var(--text-secondary);">Heritage</span>
+                        <h3 class="journal-card-title" style="margin: 10px 0 15px 0;">Stuttgart Museum: Perjalanan Melintasi Waktu</h3>
+                        <p class="journal-card-excerpt">Melihat kembali sejarah 75 tahun lebih penciptaan mobil sport legendaris dari rancangan awal Ferdinand Porsche hingga masa kini.</p>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="journal-card">
+                    <div class="journal-card-img">
+                        <img src="assets/image/porsche_taycan.png" alt="Porsche Taycan Charging E-Performance" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div>
+                        <span class="journal-tag" style="color: var(--accent-blue);">Inovasi Masa Depan</span>
+                        <h3 class="journal-card-title" style="margin: 10px 0 15px 0;">E-Fuels & Listrik: Menjaga Emosi Berkendara</h3>
+                        <p class="journal-card-excerpt">Bagaimana Porsche memadukan infrastruktur baterai masa depan dengan riset bahan bakar sintetis (e-fuels) ramah lingkungan.</p>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="journal-card">
+                    <div class="journal-card-img">
+                        <img src="assets/image/porsche_hero.png" alt="Porsche Ice Driving Academy" style="width: 100%; height: 100%; object-fit: cover; filter: hue-rotate(90deg) saturate(0.2) brightness(1.2);">
+                    </div>
+                    <div>
+                        <span class="journal-tag" style="color: #00e5ff;">Driving Academy</span>
+                        <h3 class="journal-card-title" style="margin: 10px 0 15px 0;">Ice Experience: Menguasai Batas di Atas Es</h3>
+                        <p class="journal-card-excerpt">Latihan pengendalian mobil tingkat lanjut di hamparan salju tebal Finlandia bersama instruktur balap profesional Porsche.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+       FOOTER
+       ========================================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">PORSCHE</span>
+                    <p class="footer-desc">Memberikan pengalaman berkendara kelas dunia dengan standar kemewahan tertinggi dan teknologi otomotif mutakhir Jerman.</p>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#" class="social-circle"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Model Lines</h3>
+                    <ul class="footer-links">
+                        <li><a href="models.html?filter=911">Porsche 911</a></li>
+                        <li><a href="models.html?filter=taycan">Porsche Taycan</a></li>
+                        <li><a href="models.html?filter=718">Porsche 718</a></li>
+                        <li><a href="models.html?filter=cayenne">Porsche Cayenne</a></li>
+                        <li><a href="models.html?filter=panamera">Porsche Panamera</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Kustomisasi</h3>
+                    <ul class="footer-links">
+                        <li><a href="configurator.html?model=911">Konfigurasi 911</a></li>
+                        <li><a href="configurator.html?model=taycan">Konfigurasi Taycan</a></li>
+                        <li><a href="configurator.html?model=718">Konfigurasi 718</a></li>
+                        <li><a href="configurator.html">Katalog Aksesoris</a></li>
+                        <li><a href="models.html">Daftar Harga</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Layanan</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Hubungi Dealer</a></li>
+                        <li><a href="contact.html?subject=testdrive">Booking Test Drive</a></li>
+                        <li><a href="contact.html?subject=service">Servis Berkala</a></li>
+                        <li><a href="#">Garansi Porsche</a></li>
+                        <li><a href="#">Financing & Kredit</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Perusahaan</h3>
+                    <ul class="footer-links">
+                        <li><a href="experience.html">Porsche Heritage</a></li>
+                        <li><a href="experience.html?tab=motorsport">Motorsport</a></li>
+                        <li><a href="#">Karir & Karir Global</a></li>
+                        <li><a href="#">Press Release</a></li>
+                        <li><a href="#">Hubungan Investor</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2026 Porsche Studio Indonesia. Hak Cipta Dilindungi Undang-Undang.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat & Ketentuan</a>
+                    <a href="#">Kebijakan Cookie</a>
+                    <a href="#">Peta Situs</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+       JAVASCRIPT FOR MOBILE MENU
+       ========================================== -->
+    <script>
+        // Hamburger Mobile Menu
+        const hamburger = document.getElementById('hamburger-toggle');
+        const mobileDrawer = document.getElementById('mobile-menu-drawer');
+        
+        hamburger.addEventListener('click', toggleMenu);
+        
+        function toggleMenu() {
+            hamburger.classList.toggle('open');
+            mobileDrawer.classList.toggle('open');
+            
+            const spans = hamburger.querySelectorAll('span');
+            if(hamburger.classList.contains('open')) {
+                spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+                spans[1].style.opacity = '0';
+                spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+            } else {
+                spans[0].style.transform = 'none';
+                spans[1].style.opacity = '1';
+                spans[2].style.transform = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
