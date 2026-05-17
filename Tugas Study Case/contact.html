@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Dealer & Test Drive - Porsche Studio</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Hubungi dealer resmi Porsche Studio Jakarta. Jadwalkan sesi test drive eksklusif atau diskusikan kustomisasi unit pemesanan mobil impian Anda.">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+    <header id="main-header" class="scrolled">
+        <div class="container navbar">
+            <div class="logo-container">
+                <a href="index.html" class="logo">PORSCHE</a>
+                <span class="logo-badge">STUDIO</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="models.html">Models</a></li>
+                    <li><a href="configurator.html">Configurator</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <!-- Mobile Hamburger Toggle -->
+                <div class="hamburger" id="hamburger-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="nav-active-menu" id="mobile-menu-drawer">
+        <ul>
+            <li><a href="index.html" onclick="toggleMenu()">Home</a></li>
+            <li><a href="models.html" onclick="toggleMenu()">Models</a></li>
+            <li><a href="configurator.html" onclick="toggleMenu()">Configurator</a></li>
+            <li><a href="experience.html" onclick="toggleMenu()">Experience</a></li>
+            <li><a href="contact.html" class="active" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- ==========================================
+       CONTACT MAIN SECTION
+       ========================================== -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- LEFT COLUMN: Dealer Info Panel -->
+                <div class="contact-info-panel">
+                    <div class="contact-info-header">
+                        <h2>Dealer Jakarta</h2>
+                        <p>Hubungi konsultan penjualan kami atau kunjungi ruang pamer eksklusif untuk mendiskusikan mobil sport impian Anda secara mendalam.</p>
+                    </div>
+                    
+                    <div class="contact-details-list">
+                        <!-- Contact Item 1 -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-detail-text">
+                                <h4>Alamat Showroom</h4>
+                                <p>Porsche Studio Jakarta, SCBD Lot 21, Jl. Jend. Sudirman Kav 52-53, Jakarta Selatan, 12190</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Item 2 -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-detail-text">
+                                <h4>Hotline Penjualan</h4>
+                                <p>+62 (21) 5080-9110 / +62 811-911-911 (WhatsApp)</p>
+                            </div>
+                        </div>
+
+                        <!-- Contact Item 3 -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-detail-text">
+                                <h4>Email Resmi</h4>
+                                <p>info@porsche-studio.co.id</p>
+                            </div>
+                        </div>
+
+                        <!-- Contact Item 4 -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+                            <div class="contact-detail-text">
+                                <h4>Jam Operasional</h4>
+                                <p>Senin - Sabtu: 09:00 - 19:00 WIB<br>Minggu & Hari Libur: 11:00 - 17:00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-socials">
+                        <a href="#" class="social-circle"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: Glassmorphic Test Drive / Order Form -->
+                <div class="contact-form-panel">
+                    <h3>Formulir Layanan</h3>
+                    
+                    <form id="porsche-inquiry-form" onsubmit="handleFormSubmit(event)">
+                        <div class="form-grid">
+                            
+                            <!-- Full Name -->
+                            <div class="form-group">
+                                <input type="text" id="input-name" class="form-input" placeholder=" " required>
+                                <label for="input-name" class="form-label">Nama Lengkap</label>
+                            </div>
+
+                            <!-- Phone Number -->
+                            <div class="form-group">
+                                <input type="tel" id="input-phone" class="form-input" placeholder=" " required>
+                                <label for="input-phone" class="form-label">Nomor Telepon / WA</label>
+                            </div>
+
+                            <!-- Email Address -->
+                            <div class="form-group form-full-width">
+                                <input type="email" id="input-email" class="form-input" placeholder=" " required>
+                                <label for="input-email" class="form-label">Alamat Email</label>
+                            </div>
+
+                            <!-- Subject Selector -->
+                            <div class="form-group form-full-width select-wrapper">
+                                <select id="input-subject" class="form-input" placeholder=" " required>
+                                    <option value="" disabled selected></option>
+                                    <option value="testdrive">Jadwalkan Test Drive</option>
+                                    <option value="order">Pemesanan Unit / Konfigurasi</option>
+                                    <option value="service">Jadwal Servis Berkala</option>
+                                    <option value="inquiry">Pertanyaan Umum</option>
+                                </select>
+                                <label for="input-subject" class="form-label">Kebutuhan Layanan</label>
+                            </div>
+
+                            <!-- Message Area (Pre-filled if coming from configurator) -->
+                            <div class="form-group form-full-width">
+                                <textarea id="input-message" class="form-input" placeholder=" " required></textarea>
+                                <label for="input-message" class="form-label">Detail Catatan / Pesan Anda</label>
+                            </div>
+                        </div>
+
+                        <!-- Checkbox Agreement -->
+                        <label class="form-checkbox">
+                            <input type="checkbox" required>
+                            <span>Saya menyetujui bahwa data yang saya kirimkan akan disimpan oleh Porsche Studio Indonesia untuk kebutuhan follow-up konsultasi produk sesuai dengan Kebijakan Privasi data pengguna.</span>
+                        </label>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn-porsche btn-porsche-red" style="width: 100%; padding: 18px 0; font-size: 0.9rem;">
+                            Kirim Formulir <i class="fas fa-paper-plane" style="margin-left: 10px;"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Custom Locator Grid Representation -->
+            <div class="map-container">
+                <div class="map-bg-grid"></div>
+                <div class="map-placeholder">
+                    <div class="map-content">
+                        <div class="map-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h4 style="font-size: 1.1rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px;">Studio Locator Grid</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem; max-width: 450px; margin: 0 auto;">Peta interaktif SCBD Lot 21 Jakarta. Kami siap menyambut kedatangan Anda untuk konsultasi eksklusif personal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUCCESS DYNAMIC TOAST ACCENT -->
+    <div class="toast-success" id="success-toast">
+        <i class="fas fa-check-circle" style="font-size: 1.8rem; color: var(--accent);"></i>
+        <div>
+            <div class="toast-success-title">Formulir Terkirim!</div>
+            <div class="toast-success-desc" id="toast-message-detail">Permintaan Anda sedang kami proses. Tim Konsultan akan menghubungi dalam 24 jam.</div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+       FOOTER
+       ========================================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">PORSCHE</span>
+                    <p class="footer-desc">Memberikan pengalaman berkendung kelas dunia dengan standar kemewahan tertinggi dan teknologi otomotif mutakhir Jerman.</p>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#" class="social-circle"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Model Lines</h3>
+                    <ul class="footer-links">
+                        <li><a href="models.html?filter=911">Porsche 911</a></li>
+                        <li><a href="models.html?filter=taycan">Porsche Taycan</a></li>
+                        <li><a href="models.html?filter=718">Porsche 718</a></li>
+                        <li><a href="models.html?filter=cayenne">Porsche Cayenne</a></li>
+                        <li><a href="models.html?filter=panamera">Porsche Panamera</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Kustomisasi</h3>
+                    <ul class="footer-links">
+                        <li><a href="configurator.html?model=911">Konfigurasi 911</a></li>
+                        <li><a href="configurator.html?model=taycan">Konfigurasi Taycan</a></li>
+                        <li><a href="configurator.html?model=718">Konfigurasi 718</a></li>
+                        <li><a href="configurator.html">Katalog Aksesoris</a></li>
+                        <li><a href="models.html">Daftar Harga</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Layanan</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Hubungi Dealer</a></li>
+                        <li><a href="contact.html?subject=testdrive">Booking Test Drive</a></li>
+                        <li><a href="contact.html?subject=service">Servis Berkala</a></li>
+                        <li><a href="#">Garansi Porsche</a></li>
+                        <li><a href="#">Financing & Kredit</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Perusahaan</h3>
+                    <ul class="footer-links">
+                        <li><a href="experience.html">Porsche Heritage</a></li>
+                        <li><a href="experience.html?tab=motorsport">Motorsport</a></li>
+                        <li><a href="#">Karir & Karir Global</a></li>
+                        <li><a href="#">Press Release</a></li>
+                        <li><a href="#">Hubungan Investor</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2026 Porsche Studio Indonesia. Hak Cipta Dilindungi Undang-Undang.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat & Ketentuan</a>
+                    <a href="#">Kebijakan Cookie</a>
+                    <a href="#">Peta Situs</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+       FORM HANDLING & DELEGATION JAVASCRIPT
+       ========================================== -->
+    <script>
+        // 1. Script for Hamburger Mobile Menu
+        const hamburger = document.getElementById('hamburger-toggle');
+        const mobileDrawer = document.getElementById('mobile-menu-drawer');
+        
+        hamburger.addEventListener('click', toggleMenu);
+        
+        function toggleMenu() {
+            hamburger.classList.toggle('open');
+            mobileDrawer.classList.toggle('open');
+            
+            const spans = hamburger.querySelectorAll('span');
+            if(hamburger.classList.contains('open')) {
+                spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+                spans[1].style.opacity = '0';
+                spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+            } else {
+                spans[0].style.transform = 'none';
+                spans[1].style.opacity = '1';
+                spans[2].style.transform = 'none';
+            }
+        }
+
+        // 2. Pre-fill Form Fields based on URL parameters
+        window.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const descParam = urlParams.get('desc');
+            const modelParam = urlParams.get('model');
+            const subjectParam = urlParams.get('subject');
+
+            const messageInput = document.getElementById('input-message');
+            const subjectSelect = document.getElementById('input-subject');
+
+            // Pre-fill message
+            if (descParam) {
+                messageInput.value = descParam;
+                // Trigger label float
+                messageInput.placeholder = " "; 
+            }
+
+            // Pre-fill subject based on source
+            if (modelParam) {
+                // If coming from configurator, auto-select "Pemesanan Unit / Konfigurasi"
+                subjectSelect.value = "order";
+            } else if (subjectParam) {
+                subjectSelect.value = subjectParam;
+            }
+        });
+
+        // 3. Form Submit Logic & Toast Trigger
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('input-name').value;
+            const phone = document.getElementById('input-phone').value;
+            const email = document.getElementById('input-email').value;
+            const subject = document.getElementById('input-subject').value;
+            const message = document.getElementById('input-message').value;
+
+            // Generate Toast specific details
+            const toast = document.getElementById('success-toast');
+            const toastDetailText = document.getElementById('toast-message-detail');
+            
+            let subjectCleanText = "layanan kami";
+            if (subject === "testdrive") subjectCleanText = "Reservasi Test Drive";
+            if (subject === "order") subjectCleanText = "Pemesanan Unit Konfigurasi";
+            if (subject === "service") subjectCleanText = "Jadwal Servis Berkala";
+
+            toastDetailText.textContent = `Halo ${name}, formulir [${subjectCleanText}] Anda telah diterima. Konsultan kami akan menghubungi Anda di ${phone} / ${email} segera.`;
+
+            // Play smooth loading and then pop toast
+            const submitBtn = event.target.querySelector('button[type="submit"]');
+            const originalBtnHTML = submitBtn.innerHTML;
+            
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin" style="margin-right: 10px;"></i> Memproses...';
+
+            setTimeout(() => {
+                // Restore Button State
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnHTML;
+                
+                // Show Success Toast
+                toast.classList.add('show');
+                
+                // Reset Form
+                event.target.reset();
+                
+                // Hide Toast after 5 seconds
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 5500);
+
+            }, 1200);
+        }
+    </script>
+</body>
+</html>
